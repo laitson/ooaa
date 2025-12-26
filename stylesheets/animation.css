@@ -1,0 +1,351 @@
+@keyframes scroll-right {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(125%);
+    }
+}
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-600px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+@keyframes fade-pulse {
+    0% {
+        opacity: 0;
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+@keyframes image-sequence {
+    0% {
+        background-image: url(../images/tube.svg);
+    }
+
+    30% {
+    background-image: url(../images/tube1.svg);
+    }
+    50% {
+        background-image: url(../images/tube2.svg);
+    }
+
+    75% {
+        background-image: url(../images/tube3.svg);
+    }
+
+    100% {
+        background-image: url(../images/tube.svg);
+    }
+}
+
+@keyframes text6-1-swap {
+    0% {
+        top: 45%;
+        z-index: 3;
+    }
+
+    50% {
+        top: 66.75%;
+        z-index: 5;
+        transform: translateY(-50%) scale(1.2);
+    }
+
+    100% {
+        top: 88.5%;
+        z-index: 4;
+    }
+}
+
+@keyframes text6-2-swap {
+    0% {
+        top: 88.5%;
+        z-index: 4;
+    }
+
+    50% {
+        top: 66.75%;
+        z-index: 5;
+        transform: translateY(-50%) scale(1.2);
+    }
+
+    100% {
+        top: 45%;
+        z-index: 3;
+    }
+}
+
+@keyframes text6-1-swap-back {
+    0% {
+        top: 88.5%;
+        z-index: 4;
+    }
+
+    50% {
+        top: 66.75%;
+        z-index: 5;
+        transform: translateY(-50%) scale(1.2);
+    }
+
+    100% {
+        top: 45%;
+        z-index: 3;
+    }
+}
+
+@keyframes text6-2-swap-back {
+    0% {
+        top: 45%;
+        z-index: 3;
+    }
+
+    50% {
+        top: 66.75%;
+        z-index: 5;
+        transform: translateY(-50%) scale(1.2);
+    }
+
+    100% {
+        top: 88.5%;
+        z-index: 4;
+    }
+}
+
+@keyframes shake-in-place {
+  0%, 100% {
+    transform: translateY(-50%) translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateY(-50%) translateX(-5px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateY(-50%) translateX(5px);
+  }
+}
+@keyframes hit-bounce-3 {
+    0% {
+        transform: translateY(-50%) translateX(0);
+    }
+
+    25% {
+        transform: translateY(-50%) translateX(calc(100% - 15vw)) scale(1.05);
+    }
+
+    30% {
+        transform: translateY(-50%) translateX(calc(100% - 5vw)) scale(0.95);
+    }
+
+    35% {
+        transform: translateY(-50%) translateX(calc(100% - 10vw)) scale(1.02);
+    }
+
+    40% {
+        transform: translateY(-50%) translateX(calc(100% - 5vw)) scale(0.98);
+    }
+
+    45% {
+        transform: translateY(-50%) translateX(calc(100% - 5vw));
+    }
+
+    100% {
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+@keyframes hit-bounce-4 {
+    0% {
+        transform: translateY(-50%) translateX(0);
+    }
+
+    20% {
+        transform: translateY(-50%) translateX(calc(100% - 30vw)) scale(1.05);
+    }
+
+    25% {
+        transform: translateY(-50%) translateX(calc(100% - 20vw)) scale(0.95);
+    }
+
+    30% {
+        transform: translateY(-50%) translateX(calc(100% - 25vw)) scale(1.02);
+    }
+
+    35% {
+        transform: translateY(-50%) translateX(calc(100% - 20vw)) scale(0.98);
+    }
+
+    40% {
+        transform: translateY(-50%) translateX(calc(100% - 20vw));
+    }
+
+    100% {
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+@keyframes hit-bounce-5 {
+    0% {
+        transform: translateY(-50%) translateX(0);
+    }
+
+    15% {
+        transform: translateY(-50%) translateX(calc(100% - 50vw)) scale(1.05);
+    }
+
+    20% {
+        transform: translateY(-50%) translateX(calc(100% - 40vw)) scale(0.95);
+    }
+
+    25% {
+        transform: translateY(-50%) translateX(calc(100% - 45vw)) scale(1.02);
+    }
+
+    30% {
+        transform: translateY(-50%) translateX(calc(100% - 40vw)) scale(0.98);
+    }
+
+    35% {
+        transform: translateY(-50%) translateX(calc(100% - 40vw));
+    }
+
+    100% {
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+@keyframes hit-bounce-6 {
+    0% {
+        transform: translateY(-50%) translateX(0);
+    }
+
+    10% {
+        transform: translateY(-50%) translateX(calc(100% - 70vw)) scale(1.05);
+    }
+
+    15% {
+        transform: translateY(-50%) translateX(calc(100% - 56vw)) scale(0.95);
+    }
+
+    20% {
+        transform: translateY(-50%) translateX(calc(100% - 63vw)) scale(1.02);
+    }
+
+    25% {
+        transform: translateY(-50%) translateX(calc(100% - 56vw)) scale(0.98);
+    }
+
+    30% {
+        transform: translateY(-50%) translateX(calc(100% - 56vw));
+    }
+
+    100% {
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+@keyframes shake-on-hit {
+
+    0%,
+    70%,
+    100% {
+        transform: translateY(-50%) scale(1);
+    }
+
+    30% {
+        transform: translateY(-50%) scale(1.1);
+    }
+
+    32% {
+        transform: translateY(-50%) scale(0.95);
+    }
+
+    34% {
+        transform: translateY(-50%) scale(1.05);
+    }
+
+    36% {
+        transform: translateY(-50%) scale(0.98);
+    }
+
+    38% {
+        transform: translateY(-50%) scale(1.02);
+    }
+
+    40% {
+        transform: translateY(-50%) scale(1);
+    }
+
+    45% {
+        transform: translateY(-50%) scale(1.05);
+    }
+
+    50% {
+        transform: translateY(-50%) scale(0.98);
+    }
+
+    55% {
+        transform: translateY(-50%) scale(1.02);
+    }
+
+    60% {
+        transform: translateY(-50%) scale(1);
+    }
+}
+@keyframes dots8-text-slow-pulse {
+    0% {
+        opacity: 0.3;
+    }
+    25% {
+        opacity: 0.8;
+    }
+    50% {
+        opacity: 1;
+    }
+    75% {
+        opacity: 0.8;
+    }
+    100% {
+        opacity: 0.3;
+    }
+}
+@keyframes tube8-sequence {
+    0% {
+        background-image: url(../images/tube8.svg);
+    }
+    20% {
+        background-image: url(../images/tube8-1.svg);
+    }
+    40% {
+        background-image: url(../images/tube8-2.svg);
+    }
+    60% {
+        background-image: url(../images/tube8-3.svg);
+    }
+    80% {
+        background-image: url(../images/tube8-2.svg);
+    }
+    90% {
+        background-image: url(../images/tube8-1.svg);
+    }
+    100% {
+        background-image: url(../images/tube8-1.svg);
+    }
+}

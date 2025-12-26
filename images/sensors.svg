@@ -1,0 +1,20 @@
+<svg width="407" height="223" viewBox="0 0 407 223" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="407" height="190" fill="#2E2D2B"/>
+<circle cx="49.5" cy="52.5" r="29.5" fill="#E9E9E9"/>
+<circle cx="243.966" cy="52.8595" r="29.5992" transform="rotate(-15 243.966 52.8595)" fill="#E9E9E9"/>
+<circle cx="146.793" cy="52.8594" r="29.5992" transform="rotate(-45 146.793 52.8594)" fill="#E9E9E9"/>
+<circle cx="341.141" cy="52.8596" r="29.5992" transform="rotate(45 341.141 52.8596)" fill="#E9E9E9"/>
+<rect x="47" y="23" width="4" height="30" fill="#2E2D2B"/>
+<rect x="233.613" y="24.9922" width="4.4678" height="30.1576" transform="rotate(-15 233.613 24.9922)" fill="#2E2D2B"/>
+<rect x="360.094" y="29.9531" width="4.4678" height="30.1576" transform="rotate(45 360.094 29.9531)" fill="#2E2D2B"/>
+<rect x="144.426" y="54.4395" width="4.4678" height="30.1576" transform="rotate(-45 144.426 54.4395)" fill="#2E2D2B"/>
+<circle cx="341.5" cy="137.219" r="29.5" transform="rotate(180 341.5 137.219)" fill="#E9E9E9"/>
+<circle cx="147.034" cy="136.859" r="29.5992" transform="rotate(165 147.034 136.859)" fill="#E9E9E9"/>
+<circle cx="244.207" cy="136.859" r="29.5992" transform="rotate(135 244.207 136.859)" fill="#E9E9E9"/>
+<circle cx="49.8594" cy="136.859" r="29.5992" transform="rotate(-135 49.8594 136.859)" fill="#E9E9E9"/>
+<rect x="344" y="166.719" width="4" height="30" transform="rotate(180 344 166.719)" fill="#2E2D2B"/>
+<rect x="157.387" y="164.727" width="4.4678" height="30.1576" transform="rotate(165 157.387 164.727)" fill="#2E2D2B"/>
+<rect x="30.9062" y="159.766" width="4.4678" height="30.1576" transform="rotate(-135 30.9062 159.766)" fill="#2E2D2B"/>
+<rect x="246.574" y="135.279" width="4.4678" height="30.1576" transform="rotate(135 246.574 135.279)" fill="#2E2D2B"/>
+<rect y="190" width="407" height="33" fill="#F44336"/>
+</svg>

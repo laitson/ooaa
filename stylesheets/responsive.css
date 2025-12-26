@@ -1,0 +1,595 @@
+/* Для очень больших экранов */
+@media screen and (min-width: 1921px) {
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+    /* Для разрешения 1280px ===== */
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+    html, body {
+        max-width: 1280px;
+    }
+    
+    /* Текст */
+    .scrolling-text {
+        font-size: 120px;
+    }
+    
+    .scrolling-text2,
+    .scrolling-text7,
+    .scrolling-text9 {
+        font-size: 200px;
+    }
+    
+    .scrolling-text12 {
+        font-size: 36px;
+    }
+    
+    .text5 {
+        font-size: 40px;
+    }
+    
+    .pie-text,
+    .text6-1,
+    .text6-2,
+    .graph6-text1,
+    .graph6-text2,
+    .graph6-text3,
+    .graph6-text4,
+    .graph6-text5,
+    .graph6-text6,
+    .dots8-text1,
+    .dots8-text2,
+    .dots8-text3,
+    .dots8-text4,
+    .dots8-text5,
+    .controller8-text1,
+    .controller8-text2,
+    .controller8-text3 {
+        font-size: 36px;
+    }
+    
+
+    .top-frame,
+    .footer {
+        height: 13vh;
+    }
+    .screen2 { height: 18vh;
+    }
+    .controllers,
+    .buttons,
+    .eye {
+        height: 16vh;
+    }
+    
+    .screen3,
+    .screen7,
+    .screen9 {
+        height: 22vh;
+    }
+    
+    .screen4 {
+        height: 44vh;
+    }
+    
+    .screen6 {
+        height: 76vh;
+    }
+    .sensors {
+    height: 24.5vh;    
+    }
+    
+    .screen8 {
+        height: 42vh;
+    }
+    
+    .screen10,
+    .screen11 {
+        height: 39vh;
+    }
+    
+    
+    .rectangle1-text1 { font-size: 80px; }
+    .rectangle1-text2 { font-size: 220px; }
+    .rectangle1-text3 { font-size: 42px; }
+    
+    .rectangle2-text1 { font-size: 90px; }
+    .rectangle2-text2 { font-size: 290px; }
+    .rectangle2-text3 { font-size: 42px; }
+    
+    .rectangle3-text1 { font-size: 220px; }
+    .rectangle3-text2 { font-size: 270px; }
+    .rectangle3-text3 { font-size: 42px; }
+    
+    .rectangle4-text1,
+    .rectangle4-text2 { font-size: 45px; }
+    .rectangle4-text3 { font-size: 40px; }
+    
+    .rectangle5-text1 { font-size: 100px; }
+    .rectangle5-text2 { font-size: 240px; }
+    .rectangle5-text3 { font-size: 42px; }
+    
+    .rectangle6-text1 { font-size: 220px; }
+    .rectangle6-text2 { font-size: 240px; }
+    .rectangle6-text3 { font-size: 42px; }
+}
+/*  Для iPad (768x1024) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .main {
+        flex-direction: column;
+        height: auto;
+    }
+    .top-frame,
+    .footer {
+        height: 12vh;
+    }
+   .screen2{
+        height: 20vh;
+        justify-content: space-between;
+    }
+    .controllers {
+        display: none;
+    }
+    .buttons {
+        height: 20vh;
+        width: 35%;
+    }
+    .eye {
+        height: 20vh;
+        width: 62%;
+    }
+    .screen3,
+    .screen7,
+    .screen9 {
+        height: 18vh;
+    }
+    
+    .screen4 {
+        height: 36vh;
+    }
+    
+    .screen6 {
+        height: 60vh;
+    }
+    .sensors {
+        display: none;
+    }
+    
+    .screen8 {
+        height: 37vh;
+    }
+    
+    .screen10,
+    .screen11 {
+        height: 40vh;
+    }
+    
+
+    .scrolling-text {
+        font-size: 100px;
+        animation-duration: 10s;
+    }
+    
+    .scrolling-text2,
+    .scrolling-text7,
+    .scrolling-text9 {
+        font-size: 180px;
+        animation-duration: 4s;
+    }
+    
+    .scrolling-text12 {
+        font-size: 36px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .text5 {
+        font-size: 36px;
+    }
+    
+    .text6-1,
+    .text6-2,
+    .graph6-text1,
+    .graph6-text2,
+    .graph6-text3,
+    .graph6-text4,
+    .graph6-text5,
+    .graph6-text6,
+    .dots8-text1,
+    .dots8-text2,
+    .dots8-text3,
+    .dots8-text4,
+    .dots8-text5,
+    .controller8-text1,
+    .controller8-text2,
+    .controller8-text3 {
+        font-size: 30px;
+    }
+   
+    .pie-text {
+        font-size: 28px;
+    }
+    
+    .text6-1,
+    .text6-2 {
+        font-size: 32px;
+    }
+    
+    .graph6-text1 {
+        left: 37%;
+    }
+    
+    .rectangle1-text1 { font-size: 70px; }
+    .rectangle1-text2 { font-size: 200px; }
+    .rectangle1-text3 { font-size: 32px; }
+    
+    .rectangle2-text1 { font-size: 80px; }
+    .rectangle2-text2 { font-size: 260px; }
+    .rectangle2-text3 { font-size: 32px; }
+    
+    .rectangle3-text1 { font-size: 170px;
+    top: 34%; }
+    .rectangle3-text2 { font-size: 240px; }
+    .rectangle3-text3 { font-size: 32px; }
+    
+    .rectangle4-text1,
+    .rectangle4-text2 { font-size: 40px; }
+    .rectangle4-text3 { font-size: 28px; }
+    
+    .rectangle5-text1 { font-size: 85px; }
+    .rectangle5-text2 { font-size: 220px; }
+    .rectangle5-text3 { font-size: 32px; }
+    
+    .rectangle6-text1 { font-size: 160px;
+    top: 37%; }
+    .rectangle6-text2 { font-size: 215px; }
+    .rectangle6-text3 { font-size: 32px; }
+}
+
+/* Для мобильных (361px - 768px) */
+@media screen and (min-width: 361px) and (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+    .top-frame,
+    .footer {
+        height: 10vh;
+        margin: 1%;
+        width: 98vw;
+    }
+    
+    .scrolling-text {
+        font-size: 50px;
+        animation-duration: 8s;
+    }
+    
+    .scrolling-text12 {
+        font-size: 18px;
+        animation: scroll-right 10s linear infinite;
+        white-space: normal;
+        text-align: center;
+        padding: 0 10px;
+    }
+    
+    .screen2,
+    .screen10,
+    .screen11 {
+        flex-direction: column;
+        align-items: center;
+        width: 98vw;
+        margin: 1%;
+        height: auto;
+    }
+    
+    .screen2 {
+        height: 25vh;
+    }
+    
+    .controllers,
+    .buttons {
+        display: none;
+    }
+    
+    .eye {
+        width: 100%;
+        background-position: center;
+        background-size: contain;
+    }
+    
+    .screen3,
+    .screen7,
+    .screen9 {
+        height: 15vh;
+        width: 98vw;
+        margin: 1%;
+    }
+    
+    .scrolling-text2,
+    .scrolling-text7,
+    .scrolling-text9 {
+        font-size: 90px;
+        animation-duration: 3s;
+    }
+    
+    .screen4 {
+        flex-direction: column;
+        height: auto;
+        width: 98vw;
+        margin: 1%;
+        padding: 2vh 0;
+    }
+    
+    .tube {
+        display: none;
+    }
+    .pie-chart 
+        {
+        height: 60vh;
+        width: 98%;
+        position: relative;
+    }
+    
+    .pie-text {
+        position: absolute;
+        top: 25%;
+        left: 57%;
+        transform: none;
+        font-size: 28px;
+    }
+    
+    .screen5 {
+        height: 10vh;
+        width: 98vw;
+        margin: 1%;
+    }
+    
+    .text5 {
+        font-size: 22px;
+        text-align: center;
+        padding: 0 10px;
+    }
+    
+    .screen6 {
+        height: 60vh;
+        flex-direction: row;
+        width: 98vw;
+        margin: 1%;
+        padding: 2vh 0;
+        justify-content: space-between;
+    position: relative;
+    }
+    
+    .titles6 {
+        width: 35%;
+        height: 60vh;
+        margin-bottom: 2vh;
+        justify-content: space-between;
+    position: relative;
+    }
+    .graph6 {
+        width: 63%;
+        height: 60vh;
+        margin-bottom: 2vh;
+        justify-content: space-between;
+    position: relative;
+    }
+    
+    .sensors {
+        display: none;
+    }
+    
+    .text6-1,
+    .text6-2 {
+        font-size: 24px;
+        left: 17%;
+        transform: translateX(-50%);
+    }
+    
+    .text6-1 {
+        top: 40%;
+    }
+    
+    .text6-2 {
+        top: 80%;
+    }
+    
+    .graph6-text1,
+    .graph6-text2,
+    .graph6-text3,
+    .graph6-text4,
+    .graph6-text5,
+    .graph6-text6 {
+        display: none;
+    }
+    
+    .screen8 {
+        flex-direction: column;
+        height: auto;
+        width: 98vw;
+        margin: 1%;
+        padding: 2vh 0;
+    }
+    
+    .dots8 {
+         width: 100%;
+         height: 40vh;
+    }
+    .tube8 {
+        display: none;
+    }
+    .controller8 {
+        display: none;
+    }
+    .controller8-text1,
+    .controller8-text2,
+    .controller8-text3 {
+        display: none;
+    }
+    .dots8-text1,
+    .dots8-text2,
+    .dots8-text3,
+    .dots8-text4,
+    .dots8-text5
+    {
+        font-size: 40px;
+    }
+    
+    .dots8-text1 {
+        top: 5%;
+        left: 2%;
+    }
+    .dots8-text2 {
+        top: 5%;
+        left: 80%;
+    }
+    .dots8-text3 {
+        top: 40%;
+        left: 2%;
+    }
+    .dots8-text4 {
+        display: none;
+    }
+    .dots8-text5 {
+        display: none;
+    }
+    
+    .screen10,
+    .screen11 {
+        display: none;
+    }
+}
+/*Для 360px (малые Android)*/
+@media screen and (max-width: 360px) {
+    .screen10,
+    .screen11 {
+        display: none;
+    }
+    .top-frame {
+        height: 8vh;
+        margin: 2% 2% 1%;
+    }
+    
+    .screen2 {
+        height: 15vh;
+        margin: 1% 2%;
+    }
+    .controllers,
+    .buttons {
+        display: none;
+    }
+    .eye {
+         width: 98vw;
+         height: 15vh;
+    
+    }
+    .screen3 {
+        height: 8vh;
+        margin: 1% 2%;
+    }
+    .screen4 {
+        flex-direction: column;
+        height: auto;
+        min-height: 30vh;
+        margin: 1% 2%;
+    }
+    
+    .pie-chart {
+        flex: 0 0 180px;
+        width: 180px;
+        height: 180px;
+        margin: 0 auto 2%;
+    }
+    
+    .pie-text {
+        position: static;
+        transform: none;
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: center;
+        animation: fade-pulse 8s ease-in-out infinite;
+        background-color: #e9e9e9;
+    }
+    .screen5 {
+        height: 6vh;
+    }
+    
+    .text5 {
+        font-size: 11.5px;
+    }
+    .screen6 {
+        height: 35vh;
+        margin: 1% 2%;
+        position: relative;
+    }
+    
+    .graph6 {
+        width: 100%;
+        height: 35vh;
+        background-position: center;
+    }
+    .graph6-text1,
+    .graph6-text2,
+    .graph6-text3,
+    .graph6-text4,
+    .graph6-text5,
+    .graph6-text6,
+    .text6-1,
+    .text6-2,
+    .titles6,
+    .sensors {
+        display: none;
+    }
+    .screen7 {
+        height: 8vh;
+        margin: 1% 2%;
+    }
+    .screen8 {
+        height: 20vh;
+        margin: 1% 2%;
+        position: relative;
+    }
+    
+    .dots8 {
+        width: 100%;
+        height: 100%;
+        background-position: center;
+    }
+    
+    .dots8-text1,
+    .dots8-text2,
+    .dots8-text3,
+    .dots8-text4,
+    .dots8-text5,
+    .tube8,
+    .controller8,
+    .controller8-text1,
+    .controller8-text2,
+    .controller8-text3 {
+        display: none;
+    }
+    .screen9 {
+        height: 8vh;
+        margin: 1% 2%;
+    }
+    .footer {
+        height: 6vh;
+        margin: 1% 2% 2%;
+    }
+    .scrolling-text {
+        font-size: 28px;
+    }
+    
+    .scrolling-text2,
+    .scrolling-text7,
+    .scrolling-text9 {
+        font-size: 50px;
+    }
+    
+    .text12 {
+        font-size: 12px;
+        line-height: 1.2;
+    }
+}
